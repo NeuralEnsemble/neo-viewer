@@ -2,7 +2,7 @@
   "@context": "https://w3id.org/codemeta/3.0",
   "@type": "SoftwareSourceCode",
   "name": "neural-activity-visualizer-react",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "A ReactJS component for visualizing neural activity data",
   "keywords": [
     "react",
@@ -36,12 +36,12 @@
       "id": "https://orcid.org/0000-0002-0148-8023"
     }
   ],
-  "dateModified": "2026-11-20",
-  "downloadUrl": "https://registry.npmjs.org/neural-activity-visualizer-react/-/neural-activity-visualizer-react-2.2.0.tgz",
+  "dateModified": "2026-12-02",
+  "downloadUrl": "https://registry.npmjs.org/neural-activity-visualizer-react/-/neural-activity-visualizer-react-2.3.0.tgz",
   "relatedLink": [
     "https://neoviewer.apps.ebrains.eu/react/"
   ],
-  "releaseNotes": "- Add Toggle Spike Lines, Show closest data on hover and Compare data on hover buttons to the plot toolbar (removed from Plotly.js 2's default toolbar)\n- Set an explicit text colour on the segment/signal dropdowns and the info popover, so they stay readable on pages with a dark background (new CSS custom property --nv-text-color)",
+  "releaseNotes": "- Add a preserveZoom property: when true, the plots keep the user's zoom and pan when the source or the selected signal changes (off by default)\n- Add keywords to the npm package metadata",
   "availableOnDevice": [
     "desktop",
     "mobile device"
