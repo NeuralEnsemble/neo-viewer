@@ -10,7 +10,7 @@ The API *interface* has its own version, shown at `/api/docs`; all 1.x versions 
 
 Entries for releases before 2.5.0 were reconstructed from the git history.
 
-## [Unreleased]
+## [2.6.0] - 2026-12-02
 
 ### Added
 
@@ -21,6 +21,10 @@ Entries for releases before 2.5.0 were reconstructed from the git history.
   is also set. Any user name and password, the query string and the fragment of the data
   file location (the `url` parameter) are not recorded, since they may contain access
   credentials.
+
+### Changed
+
+- The React demo uses neural-activity-visualizer-react 2.3.0.
 
 ## [2.5.0] - 2026-11-20
 

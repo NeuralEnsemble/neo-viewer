@@ -35,16 +35,16 @@
   "license": [
     "https://spdx.org/licenses/MIT"
   ],
-  "version": "2.5.0",
+  "version": "2.6.0",
   "continuousIntegration": "https://github.com/NeuralEnsemble/neo-viewer/actions/workflows/apitest.yml",
   "issueTracker": "https://github.com/NeuralEnsemble/neo-viewer/issues",
   "developmentStatus": "active",
   "codeRepository": "https://github.com/NeuralEnsemble/neo-viewer",
-  "downloadUrl": "https://github.com/NeuralEnsemble/neo-viewer/archive/refs/tags/2.5.0.tar.gz",
+  "downloadUrl": "https://github.com/NeuralEnsemble/neo-viewer/archive/refs/tags/2.6.0.tar.gz",
   "relatedLink": [
     "https://neoviewer.apps.ebrains.eu"
   ],
-  "releaseNotes": "https://github.com/NeuralEnsemble/neo-viewer/releases/tag/2.5.0",
+  "releaseNotes": "https://github.com/NeuralEnsemble/neo-viewer/releases/tag/2.6.0",
   "referencePublication": "http://doi.org/10.1016/j.softx.2024.101710",
   "programmingLanguage": [
     "Python"
@@ -62,5 +62,5 @@
   "keywords": [
     "electrophysiology"
   ],
-  "dateModified": "2026-11-20"
+  "dateModified": "2026-12-02"
 }
